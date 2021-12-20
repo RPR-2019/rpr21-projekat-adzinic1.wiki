@@ -1,0 +1,11 @@
+1. Da li aplikacija treba imati "tutorijal" za korištenje pri prvom pokretanju?
+2. Očekuje li se da aplikacija ima više jezika? Ako da, koji su to jezici?
+3. Da li je potrebno da aplikacija sadrži lične podatke svih zaposlenih (nešto poput CV)?
+4. Postoji li razlika između šefova i ostalih zaposlenika, tj. da li se prati hijerarhija u preduzeću (npr. da isključivo nadređeni imaju prisup izvještajima svojih podređenih zaposlenika, tj. da zaposlenici međusobno nemaju uvid u izvještaje drugih kolega)? Ako je odgovor potvrdan, koje su poželjne mogućnosti nadređenih, a koje podređenih? 
+6. Da li je potrebno da aplikacija isključivo vodi evidenciju o dolasku i odlasku s posla, ili je potrebno imati uvid u detalje kao što su godišnji odmori i bolovanja?
+7. Da li aplikacija treba imati sedmične/mjesečne/godišnje izvještaje?
+8. Da li je potrebno voditi računa o tome da neko neće svaki dan raditi isti broj sati, ili da neće svaki dan dolaziti i odlaziti u isto vrijeme? 
+9. Da li je potrebno vršiti proračun dnevnica na osnovu radnog vremena?
+
+
+
